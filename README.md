@@ -6,7 +6,7 @@
 ![Power BI](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-KPIs-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Concluído-00C853?style=for-the-badge)
-![DIO](https://img.shields.io/badge/DIO-Digital%20Innovation%20One-E94D5F?style=for-the-badge)
+
 
 **Análise estratégica de operações industriais de enfardamento de sucata a partir de dados sintéticos**
 
