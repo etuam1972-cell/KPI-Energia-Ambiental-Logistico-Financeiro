@@ -18,7 +18,7 @@
 
 ## 📌 Sobre o Projeto
 
-Projeto acadêmico desenvolvido com base em um **banco de dados sintético em Excel** — denominado **Banco Enfardamento Sucata** — com o objetivo de analisar indicadores operacionais, energéticos, financeiros, logísticos e ambientais relacionados ao **processo de enfardamento de sucata**.
+Projeto desenvolvido com base em um **banco de dados sintético em Excel** — denominado **Banco Enfardamento Sucata** — com o objetivo de analisar indicadores operacionais, energéticos, financeiros, logísticos e ambientais relacionados ao **processo de enfardamento de sucata**.
 
 > A proposta foi transformar dados operacionais em **informações estratégicas** por meio de Excel, Tabelas Dinâmicas, KPIs e métricas de desempenho, simulando um cenário real de **tomada de decisão industrial**.
 
@@ -56,7 +56,7 @@ Os indicadores foram construídos para comparar **dois cenários operacionais**:
 
 ## 🗂️ Base de Dados
 
-O projeto utiliza um **banco de dados sintético** desenvolvido para fins acadêmicos, contendo informações operacionais do processo de enfardamento.
+O projeto utiliza um **banco de dados sintético** contendo informações operacionais de um processo de enfardamento de sucata.
 
 ### 📋 Variáveis Originais
 
