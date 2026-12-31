@@ -288,7 +288,7 @@ flowchart TD
 
 <div align="center">
 
-**Desenvolvido com 💙 para fins acadêmicos — análise de dados e Business Intelligence aplicados à indústria.**
+**Desenvolvido com 💙 — análise de dados e Business Intelligence aplicados à indústria.**
 
 [![DIO](https://img.shields.io/badge/DIO-Meu%20Perfil-E94D5F?style=for-the-badge)](https://www.dio.me)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
